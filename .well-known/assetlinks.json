@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.dmmashaly_dev.twa",
+    "sha256_cert_fingerprints": ["4E:29:70:58:12:9B:96:F3:34:AF:63:07:58:E3:39:9E:35:72:0B:2E:45:33:29:A9:98:19:2D:DD:51:DE:49:6F"]
+  }
+}]
